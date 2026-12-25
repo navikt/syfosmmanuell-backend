@@ -19,7 +19,7 @@ val nimbusdsVersion = "10.9.1"
 val caffeineVersion = "3.2.4"
 val testcontainerVersion = "2.0.5"
 val kotlinVersion = "2.4.20"
-val kafkaVersion = "4.3.1"
+val kafkaVersion = "4.3.2"
 val ktfmtVersion = "0.56"
 val ktorVersion = "3.6.0"
 
